@@ -38,22 +38,28 @@ The system monitors the transport layer for specific TCP flag combinations. If a
 ## Install Dependencies:
 
 Bash
+
 sudo apt update
 sudo apt install python3-scapy -y
 Run the IPS:
 
 Bash
+
 sudo python3 main.py
+
 🧪 Testing
 You can test the prevention logic using Nmap:
 
 Bash
+
 # In a separate terminal
 nmap -sS -p 1-1000 127.0.0.1
 Check the firewall status to confirm the block:
 
 Bash
+
 sudo iptables -L -n
+
 ⚠️ Disclaimer
 This project is for educational purposes. Ensure you have permission to monitor and block traffic on any network you test this on. Always remember to clear your iptables rules after testing on your own machine: sudo iptables -F.
 
