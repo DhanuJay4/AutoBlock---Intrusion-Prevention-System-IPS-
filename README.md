@@ -59,8 +59,3 @@ This project is for educational purposes. Ensure you have permission to monitor 
 
 
 ---
-
-### Next Steps
-1. Create a new repository on GitHub named **"Python-IPS"**.
-2. Upload these files.
-3. **Important:** Take a screenshot of your terminal showing the red alerts and the `iptables` block, and upload it to your GitHub repository folder. You can then reference it in the README to prove the code works.
